@@ -118,7 +118,7 @@ ctx.drawImage(img,sx,sy,sw,sh,0,0,1000,400);
 
 const r=Math.random();
 
-if(r<0.35){
+if(r<0){
 
 ctx.save();
 ctx.globalCompositeOperation="destination-in";
